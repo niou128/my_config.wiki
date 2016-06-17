@@ -13,9 +13,18 @@ Voici les étapes à suivre pour la partie serveur :
 9. Sur Linux et Mac, cocher la case BUILD_SHARED. Sur Windows, elle doit être décochée
 10. Cliquer sur le bouton "Configure"
 11. Une fois le message "Configuring done" affiché, cliquer sur le bouton "Generate"
-12. Compiler le projet
+12. Compiler la bibliothèque Restbed
     1. Si le type de projet est "Unix Makefile" :
         1. Aller au dossier build en ligne de commande (`cd my_config/server/lib/restbed/build`)
         2. Exécuter la commande `make && make install`
     2. Si le type de projet est "Visual Studio" ou "Xcode" :
         1. Ouvrir le projet généré dans le dossier `my_config/server/lib/restbed/build`
+        2. Compiler le dossier / projet "ALL_BUILD"
+        3. Compiler le dossier / projet "INSTALL"
+13. Compiler le projet
+     1. Ouvrir CMake (interface graphique)
+     2. Supprimer le cache CMake `File > Delete Cache`
+     3. Définir comme dossier source le répertoire `my_config/server/lib/restbed`
+     4. Définir comme dossier build le répertoire `my_config/server/lib/restbed/build`
+     5. Cliquer sur le bouton "Configure"
+     6. Choisir le type de projet
