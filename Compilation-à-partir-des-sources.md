@@ -24,7 +24,7 @@ Voici les étapes à suivre pour la partie serveur :
 13. Compiler le projet
      1. Ouvrir CMake (interface graphique)
      2. Supprimer le cache CMake `File > Delete Cache`
-     3. Définir comme dossier source le répertoire `my_config/server/lib/restbed`
-     4. Définir comme dossier build le répertoire `my_config/server/lib/restbed/build`
+     3. Définir comme dossier source le répertoire `my_config/server`
+     4. Définir comme dossier build le répertoire `my_config/server/build`
      5. Cliquer sur le bouton "Configure"
      6. Choisir le type de projet
