@@ -9,7 +9,20 @@ Si _qmake_ n'est pas installé en ligne de commande, vous trouverez le binaire d
 Dans le répertoire /client/build, executer make.
 
 ## Lancer le programme
-Dans le répertoire /client/build, lancer l'executable port_client.
+Dans le répertoire /client/build, lancer l'executable port_client
+
+# Linux
+
+## Dépendences
+Avant de pouvoir compiler les sources, il va falloir installer la bibliothèque OpenGL utilisée par Qt.
+
+Pour ce faire, exécutez copiez-collez la ligne de commande suivante : ```sudo apt-get install mesa-common-dev libgl1-mesa-dev libglu1-mesa-dev```
+
+## Compilation des sources
+Mêmes instructions que pour Mac OS X
+
+## Lancer le programme
+Mêmes instructions que pour Mac OS X
 
 # Windows
-Compliler et lancer le programme avec QT Creator
+Compiler et lancer le programme avec QT Creator
