@@ -25,4 +25,4 @@ Mêmes instructions que pour Mac OS X
 Mêmes instructions que pour Mac OS X
 
 # Windows
-Compiler et lancer le programme avec QT Creator
+Lancez le programme QT Creator et ouvrez le projet de la partie client (fichier "port_client.pro").
