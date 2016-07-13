@@ -1,5 +1,5 @@
 # Télécharger QT (version 5.7)
-Disponible sur ce lien : [https://www.qt.io/download-open-source/](https://www.qt.io/download-open-source/)
+Disponible sur ce lien : [https://www.qt.io/download-open-source/](https://www.qt.io/download-open-source/). Lancez l'installation et suivez les instructions en cochant les cases "5.7" et "Tools".
 
 # Mac OSX
 ## Compilation des sources
